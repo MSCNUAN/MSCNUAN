@@ -1,96 +1,119 @@
+<!-- NUAN PROFILE V3.0 · MSCNUAN · GitHub Profile README -->
 <div align="center">
+  <img src="assets/nuan-profile-banner.png" width="100%" alt="NUAN LAB · 暖暖的数字小窝｜让折腾变得简单有趣" />
+</div>
 
-<!-- 二次元赛博风欢迎横幅 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F7FD5,50:86A8E7,100:91EAE4&height=190&section=header&text=NuanNuan%20Lab&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E8%AE%A9%E6%8A%98%E8%85%BE%E5%8F%98%E5%BE%97%E7%AE%80%E5%8D%95%E6%9C%89%E8%B6%A3&descAlignY=58&descSize=16" />
+# 你好呀，我是暖暖 👋
 
-# ✨ 欢迎连接到暖暖的赛博小窝 ✨
+这里是 **NUAN LAB · 暖暖的数字小窝**，也是我的开源项目和折腾记录收纳盒。
 
-<img src="https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&size=24&pause=1200&color=86E7FF&center=true&vCenter=true&width=720&lines=%F0%9F%8E%AC+YouTube+%E6%95%99%E7%A8%8B%E5%88%9B%E4%BD%9C%E8%80%85;%F0%9F%92%BB+NAS+%2F+%E8%BD%AF%E4%BB%B6+%2F+%E7%8E%A9%E6%9C%BA+%2F+%E7%BD%91%E7%BB%9C%E5%B7%A5%E5%85%B7;%F0%9F%8C%B8+%E6%8A%8A%E5%A4%8D%E6%9D%82%E6%95%99%E7%A8%8B%E5%8F%98%E6%88%90%E5%B0%8F%E7%99%BD%E4%B9%9F%E8%83%BD%E7%9C%8B%E6%87%82%E7%9A%84%E5%86%85%E5%AE%B9" alt="Typing SVG" />
+我是一名教程类 YouTube 视频博主、个人博客作者，也是一个喜欢尝试新工具的二次元爱好者。平时主要折腾 NAS、Docker、飞牛 FnOS、网络工具与 AI 应用，也会把生活中遇到的实际问题做成小工具。
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=MSCNUAN&label=Profile%20Views&color=86A8E7&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/MSCNUAN?style=for-the-badge&label=Followers&color=91EAE4" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/MSCNUAN?style=for-the-badge&label=Stars&color=FFD6E7" alt="GitHub stars" />
-</p>
+**不追求复杂，让每个第一次接触技术的人也能轻松上手。**
 
-> 🟢 **System Status:** `Online`  
-> 🌌 **Mission:** `让折腾变得简单有趣`  
-> 🎀 **Role:** `YouTube 教程创作者 / 博客主 / 资源整理爱好者`
+`NAS & 自托管` · `开源工具` · `AI 辅助创作` · `数码玩机`
 
+---
+
+## 🛰️ 找到暖暖
+
+| 平台 | 内容 |
+| :--- | :--- |
+| **[暖暖の小窝](https://www.nuan1145.eu.cc/)** | 图文教程、软件分享、折腾记录 |
+| **[资源导航站](https://tools.nuan1145.eu.cc/)** | 常用工具、实用网站与资源收藏 |
+| **[YouTube 频道](https://www.youtube.com/@msc6392)** | 小白友好的实操视频教程 |
+| **[Telegram 频道](https://t.me/NUAN114514)** | 最新内容、资源分享与更新通知 |
+| **[Telegram 聊天群](https://t.me/MSC4652)** | 工具答疑、项目反馈与日常交流 |
+
+---
+
+## 🛠️ 精选开源与公开项目
+
+从自己的实际需求出发，做一些好理解、能上手的小工具。
+
+| 项目 | 主要用途 |
+| :--- | :--- |
+| **[消息接力 · Message Relay](https://github.com/MSCNUAN/message-relay-android)** | Android 消息转发工具，将短信、微信、应用通知与电话事件同步到 Bark、飞书或钉钉。 |
+| **[居委会排班表 · Duty Schedule](https://github.com/MSCNUAN/duty-schedule)** | 单文件离线排班工具，支持表格导入、自动排班、打印及飞书推送。 |
+| **[NuanNuan Tools](https://github.com/MSCNUAN/nuannuan-tools)** | 轻量个人资源聚合与导航页面，提供可自行修改的源码。 |
+| **[Scriptable 随机头像小组件](https://github.com/MSCNUAN/scriptable-random-avatar-widget)** | iOS 二次元随机头像桌面组件，支持深色模式与大图预览保存。 |
+
+[浏览全部公开仓库](https://github.com/MSCNUAN?tab=repositories) · [消息接力 Releases](https://github.com/MSCNUAN/message-relay-android/releases)
+
+> 部分项目借助 AI 辅助开发，仍可能存在兼容性问题或需要进一步测试。欢迎通过对应仓库的 Issues 提交脱敏反馈。
+
+---
+
+## 💻 技术与日常工具
+
+| 方向 | 关注与使用的工具 |
+| :--- | :--- |
+| **自托管与服务器** | Docker · Docker Compose · NAS · 飞牛 FnOS · Linux |
+| **网站与网络** | HTML · CSS · JavaScript · Halo · Cloudflare · iStoreOS |
+| **移动端与自动化** | Android · Kotlin · Scriptable · iOS 快捷指令 |
+| **创作与开发辅助** | GitHub · Markdown · VS Code · OpenAI Codex · AI 工具 |
+
+## 🌱 最近想做的事情
+
+- 挖掘适合 NAS 和 Docker 新手的实用开源项目，整理部署教程。
+- 继续完善个人工具、Android 消息接力与排班相关项目。
+- 分享 AI、自动化和数码设备带来的效率玩法。
+- 持续更新博客、YouTube 与 Telegram 的小白向内容。
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <a href="https://github.com/MSCNUAN?tab=followers"><img src="https://img.shields.io/github/followers/MSCNUAN?style=flat-square&amp;label=Followers&amp;color=8B7BEF" alt="GitHub Followers" /></a>
+  <a href="https://github.com/MSCNUAN?tab=repositories"><img src="https://img.shields.io/github/stars/MSCNUAN?style=flat-square&amp;label=Stars&amp;color=31889B" alt="GitHub Stars" /></a>
+  <br />
+  <sub>感谢每一次 Star、Issue 与有价值的反馈。</sub>
 </div>
 
 ---
 
-## 🌸 About Me | 关于暖暖
+## 🎀 NUAN 的表情包宇宙
 
-你好呀，我是 **暖暖**。  
-这里是我的 GitHub 主页，也是我的「赛博自留地」和「项目收纳盒」。
+银发、蓝紫色眼睛、赛博耳机和一枚 NUAN 发夹，是我的 Q 版个人形象。
 
-我主要分享 **软件工具、NAS、网络工具、玩机技巧、实用网站和资源导航**。  
-目标很简单：把复杂教程拆成清晰步骤，让刚入门的小白也能跟着操作。
-
-```txt
-NuanNuan.exe is running...
-├─ 教程方向：NAS / 软件工具 / 网络工具 / 实用资源
-├─ 内容风格：小白友好、步骤清晰、少一点黑话
-├─ 更新地点：博客 / YouTube / Telegram / GitHub
-└─ 当前任务：持续把折腾变得简单有趣 ✨
-```
+- **[第一弹 · 暖暖不太正常](https://t.me/addstickers/NUAN_Sticker_V1)** — 抽象日常，适合聊天时突然发疯。
+- **[第二弹 · 暖暖带薪发疯](https://t.me/addstickers/NUAN_Work_Meltdown)** — 上班专用精神状态表情包。
 
 ---
 
-## 🛰️ Main Nodes | 核心据点
+## 🧰 自用工具与精选资源
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🏠 暖暖の小窝</h3>
-      <p>教程、软件分享、折腾记录与个人博客主站。</p>
-      <a href="https://nuan1145.eu.cc/">
-        <img src="https://img.shields.io/badge/Blog-%E6%9A%96%E6%9A%96%E3%81%AE%E5%B0%8F%E7%AA%9D-86A8E7?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white" alt="Blog" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <h3>🧭 资源导航站</h3>
-      <p>常用工具、实用网站、资源入口的一站式导航。</p>
-      <a href="https://tools.nuan1145.eu.cc/">
-        <img src="https://img.shields.io/badge/Tools-%E8%B5%84%E6%BA%90%E5%AF%BC%E8%88%AA%E7%AB%99-91EAE4?style=for-the-badge&logo=vercel&logoColor=white" alt="Tools" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🎬 YouTube 频道</h3>
-      <p>视频教程与折腾分享，适合边看边操作。</p>
-      <a href="https://www.youtube.com/@msc6392">
-        <img src="https://img.shields.io/badge/YouTube-%E6%9A%96%E6%9A%96%E6%95%99%E7%A8%8B-FF6B6B?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <h3>✈️ Telegram 社区</h3>
-      <p>资源发布、更新通知、日常交流都在这里。</p>
-      <a href="https://t.me/NUAN114514">
-        <img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
-      </a>
-      <a href="https://t.me/MSC4652">
-        <img src="https://img.shields.io/badge/Telegram-%E7%BE%A4%E7%BB%84-86A8E7?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Group" />
-      </a>
-    </td>
-  </tr>
-</table>
+以下部分链接含推广或邀请关系，请按需选择。
 
----
+<details>
+<summary>展开资源导航与推广链接</summary>
 
-## 🎮 What I Share | 我主要分享什么
+| 资源 | 入口 |
+| :--- | :--- |
+| PikPak 磁力下载与文件管理 | [邀请链接](https://mypikpak.com/drive/activity/invited?invitation-code=66396543) |
+| Xesim 实体 eSIM 卡 | [推广链接](https://xesim.cc/?DIST=RUBBH1k%3D) · 优惠码 `NUAN`（9 折） |
+| 海外账号 / AI / 流媒体 / 游戏服务 | [服务入口](https://accboyytbnn.acceboy.com/) |
+| Apple 外区 ID / 软件 / 充值卡 | [服务入口](https://goso002.com/?from=24529) |
+| 自用机场推荐 | [查看最新 Telegram 使用分享](https://t.me/NUAN114514/543?single) |
 
-- 🧰 **实用工具**：软件、网站、资源导航、效率工具
-- 🖥️ **NAS 与服务器**：家庭服务器、Docker、部署与折腾记录
-- 🌐 **网络工具**：分流配置、网络环境优化、常用服务整理
-- 🎬 **视频教程**：把复杂步骤拆成小白能跟着做的教程
-- 🧪 **个人项目**：好玩、实用、能直接上手的小项目
+第三方服务并非由本人运营，优惠、价格与可用性可能变化。使用前请核实来源、设备兼容性、账号安全、平台规则和适用法律法规；请尊重版权，按需选择，不盲目消费。
 
----
+</details>
 
-## 🧩 Tech & Tools | 常用技术栈
+## 💜 支持我的创作
+
+如果我的教程或项目刚好帮到了你，点个免费的 Star、分享给朋友，或者在 Issues 里告诉我使用体验，就是很棒的支持。
+
+也欢迎自愿为暖暖补充一点创作电量，用于网站维护、软件与测试设备等创作开支。
 
 <div align="center">
+  <a href="https://ifdian.net/a/NUAN114514"><img src="https://img.shields.io/badge/爱发电-支持暖暖-946CE0?style=for-the-badge&amp;logo=afdian&amp;logoColor=white" alt="爱发电 · 支持暖暖" /></a>
+  <br />
+  <sub>赞助完全自愿，量力而行，不影响开源项目的使用。</sub>
+</div>
+
+---
+
+<div align="center">
+  <strong>保持热爱，持续折腾。</strong><br />
+  <sub>NUAN LAB · MSCNUAN</sub>
+</div>
